@@ -1,8 +1,6 @@
 # config.yaml
 
-openai:
-  api_key: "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"
-  org_id: "org-v1OxfSDLcUhxHFsp1r8SkVtl"
+
 
 postgres:
   host: "localhost"

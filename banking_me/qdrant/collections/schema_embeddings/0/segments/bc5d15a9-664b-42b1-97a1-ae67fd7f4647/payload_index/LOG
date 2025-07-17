@@ -1,0 +1,244 @@
+2025/07/17-09:19:27.292085 5acc RocksDB version: 9.9.3
+2025/07/17-09:19:27.300521 5acc Compile date 2024-12-05 01:25:31
+2025/07/17-09:19:27.300568 5acc DB SUMMARY
+2025/07/17-09:19:27.300600 5acc Host name (Env):  WLHQ-1486
+2025/07/17-09:19:27.300626 5acc DB Session ID:  XJEAZ3Z14JC13UBFWN2F
+2025/07/17-09:19:27.302246 5acc SST files in C:/Users/AsmitaDesai/Documents/My_projects/banking_me/qdrant\collections\schema_embeddings\0\segments\bc5d15a9-664b-42b1-97a1-ae67fd7f4647\payload_index dir, Total Num: 0, files: 
+2025/07/17-09:19:27.302293 5acc Write Ahead Log file in C:/Users/AsmitaDesai/Documents/My_projects/banking_me/qdrant\collections\schema_embeddings\0\segments\bc5d15a9-664b-42b1-97a1-ae67fd7f4647\payload_index: 
+2025/07/17-09:19:27.302687 5acc                         Options.error_if_exists: 0
+2025/07/17-09:19:27.303222 5acc                       Options.create_if_missing: 1
+2025/07/17-09:19:27.303243 5acc                         Options.paranoid_checks: 1
+2025/07/17-09:19:27.303589 5acc             Options.flush_verify_memtable_count: 1
+2025/07/17-09:19:27.303604 5acc          Options.compaction_verify_record_count: 1
+2025/07/17-09:19:27.303618 5acc                               Options.track_and_verify_wals_in_manifest: 0
+2025/07/17-09:19:27.303630 5acc        Options.verify_sst_unique_id_in_manifest: 1
+2025/07/17-09:19:27.303642 5acc                                     Options.env: 000001734D4C5C90
+2025/07/17-09:19:27.303654 5acc                                      Options.fs: WinFS
+2025/07/17-09:19:27.304011 5acc                                Options.info_log: 000001734D59E0B0
+2025/07/17-09:19:27.304026 5acc                Options.max_file_opening_threads: 16
+2025/07/17-09:19:27.304039 5acc                              Options.statistics: 0000000000000000
+2025/07/17-09:19:27.304051 5acc                               Options.use_fsync: 0
+2025/07/17-09:19:27.304063 5acc                       Options.max_log_file_size: 1048576
+2025/07/17-09:19:27.304076 5acc                  Options.max_manifest_file_size: 1073741824
+2025/07/17-09:19:27.304418 5acc                   Options.log_file_time_to_roll: 0
+2025/07/17-09:19:27.304433 5acc                       Options.keep_log_file_num: 1
+2025/07/17-09:19:27.304445 5acc                    Options.recycle_log_file_num: 0
+2025/07/17-09:19:27.304456 5acc                         Options.allow_fallocate: 1
+2025/07/17-09:19:27.304468 5acc                        Options.allow_mmap_reads: 0
+2025/07/17-09:19:27.304480 5acc                       Options.allow_mmap_writes: 0
+2025/07/17-09:19:27.304491 5acc                        Options.use_direct_reads: 0
+2025/07/17-09:19:27.304835 5acc                        Options.use_direct_io_for_flush_and_compaction: 0
+2025/07/17-09:19:27.304848 5acc          Options.create_missing_column_families: 1
+2025/07/17-09:19:27.304860 5acc                              Options.db_log_dir: 
+2025/07/17-09:19:27.304872 5acc                                 Options.wal_dir: 
+2025/07/17-09:19:27.304887 5acc                Options.table_cache_numshardbits: 6
+2025/07/17-09:19:27.304898 5acc                         Options.WAL_ttl_seconds: 0
+2025/07/17-09:19:27.305225 5acc                       Options.WAL_size_limit_MB: 0
+2025/07/17-09:19:27.305244 5acc                        Options.max_write_batch_group_size_bytes: 1048576
+2025/07/17-09:19:27.305255 5acc             Options.manifest_preallocation_size: 4194304
+2025/07/17-09:19:27.305265 5acc                     Options.is_fd_close_on_exec: 1
+2025/07/17-09:19:27.305276 5acc                   Options.advise_random_on_open: 1
+2025/07/17-09:19:27.305288 5acc                    Options.db_write_buffer_size: 0
+2025/07/17-09:19:27.305654 5acc                    Options.write_buffer_manager: 000001734D5A7590
+2025/07/17-09:19:27.305668 5acc           Options.random_access_max_buffer_size: 1048576
+2025/07/17-09:19:27.305680 5acc                      Options.use_adaptive_mutex: 0
+2025/07/17-09:19:27.305690 5acc                            Options.rate_limiter: 0000000000000000
+2025/07/17-09:19:27.305702 5acc     Options.sst_file_manager.rate_bytes_per_sec: 0
+2025/07/17-09:19:27.306128 5acc                       Options.wal_recovery_mode: 0
+2025/07/17-09:19:27.306157 5acc                  Options.enable_thread_tracking: 0
+2025/07/17-09:19:27.306168 5acc                  Options.enable_pipelined_write: 0
+2025/07/17-09:19:27.306177 5acc                  Options.unordered_write: 0
+2025/07/17-09:19:27.306187 5acc         Options.allow_concurrent_memtable_write: 1
+2025/07/17-09:19:27.306213 5acc      Options.enable_write_thread_adaptive_yield: 1
+2025/07/17-09:19:27.306224 5acc             Options.write_thread_max_yield_usec: 100
+2025/07/17-09:19:27.306234 5acc            Options.write_thread_slow_yield_usec: 3
+2025/07/17-09:19:27.306243 5acc                               Options.row_cache: None
+2025/07/17-09:19:27.306253 5acc                              Options.wal_filter: None
+2025/07/17-09:19:27.306262 5acc             Options.avoid_flush_during_recovery: 0
+2025/07/17-09:19:27.306271 5acc             Options.allow_ingest_behind: 0
+2025/07/17-09:19:27.306280 5acc             Options.two_write_queues: 0
+2025/07/17-09:19:27.306289 5acc             Options.manual_wal_flush: 0
+2025/07/17-09:19:27.306299 5acc             Options.wal_compression: 0
+2025/07/17-09:19:27.306310 5acc             Options.background_close_inactive_wals: 0
+2025/07/17-09:19:27.306320 5acc             Options.atomic_flush: 0
+2025/07/17-09:19:27.306330 5acc             Options.avoid_unnecessary_blocking_io: 0
+2025/07/17-09:19:27.306339 5acc             Options.prefix_seek_opt_in_only: 0
+2025/07/17-09:19:27.306348 5acc                 Options.persist_stats_to_disk: 0
+2025/07/17-09:19:27.306357 5acc                 Options.write_dbid_to_manifest: 1
+2025/07/17-09:19:27.306367 5acc                 Options.write_identity_file: 1
+2025/07/17-09:19:27.306377 5acc                 Options.log_readahead_size: 0
+2025/07/17-09:19:27.306387 5acc                 Options.file_checksum_gen_factory: Unknown
+2025/07/17-09:19:27.306398 5acc                 Options.best_efforts_recovery: 0
+2025/07/17-09:19:27.306408 5acc                Options.max_bgerror_resume_count: 2147483647
+2025/07/17-09:19:27.306419 5acc            Options.bgerror_resume_retry_interval: 1000000
+2025/07/17-09:19:27.306428 5acc             Options.allow_data_in_errors: 0
+2025/07/17-09:19:27.306438 5acc             Options.db_host_id: __hostname__
+2025/07/17-09:19:27.306447 5acc             Options.enforce_single_del_contracts: true
+2025/07/17-09:19:27.306459 5acc             Options.metadata_write_temperature: kUnknown
+2025/07/17-09:19:27.306470 5acc             Options.wal_write_temperature: kUnknown
+2025/07/17-09:19:27.306480 5acc             Options.max_background_jobs: 2
+2025/07/17-09:19:27.306490 5acc             Options.max_background_compactions: -1
+2025/07/17-09:19:27.306500 5acc             Options.max_subcompactions: 1
+2025/07/17-09:19:27.306510 5acc             Options.avoid_flush_during_shutdown: 0
+2025/07/17-09:19:27.306520 5acc           Options.writable_file_max_buffer_size: 1048576
+2025/07/17-09:19:27.306529 5acc             Options.delayed_write_rate : 16777216
+2025/07/17-09:19:27.306540 5acc             Options.max_total_wal_size: 0
+2025/07/17-09:19:27.306551 5acc             Options.delete_obsolete_files_period_micros: 180000000
+2025/07/17-09:19:27.306561 5acc                   Options.stats_dump_period_sec: 600
+2025/07/17-09:19:27.306571 5acc                 Options.stats_persist_period_sec: 600
+2025/07/17-09:19:27.306582 5acc                 Options.stats_history_buffer_size: 1048576
+2025/07/17-09:19:27.306595 5acc                          Options.max_open_files: 256
+2025/07/17-09:19:27.306606 5acc                          Options.bytes_per_sync: 0
+2025/07/17-09:19:27.306616 5acc                      Options.wal_bytes_per_sync: 0
+2025/07/17-09:19:27.306626 5acc                   Options.strict_bytes_per_sync: 0
+2025/07/17-09:19:27.306637 5acc       Options.compaction_readahead_size: 2097152
+2025/07/17-09:19:27.306647 5acc                  Options.max_background_flushes: -1
+2025/07/17-09:19:27.306656 5acc Options.daily_offpeak_time_utc: 
+2025/07/17-09:19:27.306706 5acc Compression algorithms supported:
+2025/07/17-09:19:27.306721 5acc 	kZSTD supported: 0
+2025/07/17-09:19:27.306732 5acc 	kSnappyCompression supported: 1
+2025/07/17-09:19:27.306742 5acc 	kBZip2Compression supported: 0
+2025/07/17-09:19:27.306752 5acc 	kZlibCompression supported: 0
+2025/07/17-09:19:27.306763 5acc 	kLZ4Compression supported: 1
+2025/07/17-09:19:27.306773 5acc 	kXpressCompression supported: 0
+2025/07/17-09:19:27.306783 5acc 	kLZ4HCCompression supported: 1
+2025/07/17-09:19:27.306793 5acc 	kZSTDNotFinalCompression supported: 0
+2025/07/17-09:19:27.306804 5acc Fast CRC32 supported: Not supported on x86
+2025/07/17-09:19:27.306813 5acc DMutex implementation: std::mutex
+2025/07/17-09:19:27.306823 5acc Jemalloc supported: 0
+2025/07/17-09:19:27.378401 5acc               Options.comparator: leveldb.BytewiseComparator
+2025/07/17-09:19:27.378425 5acc           Options.merge_operator: None
+2025/07/17-09:19:27.378437 5acc        Options.compaction_filter: None
+2025/07/17-09:19:27.378448 5acc        Options.compaction_filter_factory: None
+2025/07/17-09:19:27.378460 5acc  Options.sst_partitioner_factory: None
+2025/07/17-09:19:27.378470 5acc         Options.memtable_factory: SkipListFactory
+2025/07/17-09:19:27.378479 5acc            Options.table_factory: BlockBasedTable
+2025/07/17-09:19:27.378534 5acc            table_factory options:   flush_block_policy_factory: FlushBlockBySizePolicyFactory (000001734BA11520)
+  cache_index_and_filter_blocks: 0
+  cache_index_and_filter_blocks_with_high_priority: 1
+  pin_l0_filter_and_index_blocks_in_cache: 0
+  pin_top_level_index_and_filter: 1
+  index_type: 0
+  data_block_index_type: 0
+  index_shortening: 1
+  data_block_hash_table_util_ratio: 0.750000
+  checksum: 4
+  no_block_cache: 0
+  block_cache: 000001734D442C10
+  block_cache_name: LRUCache
+  block_cache_options:
+    capacity : 33554432
+    num_shard_bits : 6
+    strict_capacity_limit : 0
+    memory_allocator : None
+    high_pri_pool_ratio: 0.500
+    low_pri_pool_ratio: 0.000
+  persistent_cache: 0000000000000000
+  block_size: 4096
+  block_size_deviation: 10
+  block_restart_interval: 16
+  index_block_restart_interval: 1
+  metadata_block_size: 4096
+  partition_filters: 0
+  use_delta_encoding: 1
+  filter_policy: nullptr
+  whole_key_filtering: 1
+  verify_compression: 0
+  read_amp_bytes_per_bit: 0
+  format_version: 6
+  enable_index_compression: 1
+  block_align: 0
+  max_auto_readahead_size: 262144
+  prepopulate_block_cache: 0
+  initial_auto_readahead_size: 8192
+  num_file_reads_for_auto_readahead: 2
+2025/07/17-09:19:27.378549 5acc        Options.write_buffer_size: 10485760
+2025/07/17-09:19:27.378561 5acc  Options.max_write_buffer_number: 2
+2025/07/17-09:19:27.378571 5acc          Options.compression: LZ4
+2025/07/17-09:19:27.378592 5acc                  Options.bottommost_compression: Disabled
+2025/07/17-09:19:27.378603 5acc       Options.prefix_extractor: nullptr
+2025/07/17-09:19:27.378613 5acc   Options.memtable_insert_with_hint_prefix_extractor: nullptr
+2025/07/17-09:19:27.378623 5acc             Options.num_levels: 7
+2025/07/17-09:19:27.378633 5acc        Options.min_write_buffer_number_to_merge: 1
+2025/07/17-09:19:27.378643 5acc     Options.max_write_buffer_number_to_maintain: 0
+2025/07/17-09:19:27.378653 5acc     Options.max_write_buffer_size_to_maintain: 0
+2025/07/17-09:19:27.378664 5acc            Options.bottommost_compression_opts.window_bits: -14
+2025/07/17-09:19:27.378675 5acc                  Options.bottommost_compression_opts.level: 32767
+2025/07/17-09:19:27.378697 5acc               Options.bottommost_compression_opts.strategy: 0
+2025/07/17-09:19:27.378711 5acc         Options.bottommost_compression_opts.max_dict_bytes: 0
+2025/07/17-09:19:27.378721 5acc         Options.bottommost_compression_opts.zstd_max_train_bytes: 0
+2025/07/17-09:19:27.378740 5acc         Options.bottommost_compression_opts.parallel_threads: 1
+2025/07/17-09:19:27.378752 5acc                  Options.bottommost_compression_opts.enabled: false
+2025/07/17-09:19:27.378763 5acc         Options.bottommost_compression_opts.max_dict_buffer_bytes: 0
+2025/07/17-09:19:27.378785 5acc         Options.bottommost_compression_opts.use_zstd_dict_trainer: true
+2025/07/17-09:19:27.378800 5acc            Options.compression_opts.window_bits: -14
+2025/07/17-09:19:27.378811 5acc                  Options.compression_opts.level: 32767
+2025/07/17-09:19:27.378827 5acc               Options.compression_opts.strategy: 0
+2025/07/17-09:19:27.378848 5acc         Options.compression_opts.max_dict_bytes: 0
+2025/07/17-09:19:27.378868 5acc         Options.compression_opts.zstd_max_train_bytes: 0
+2025/07/17-09:19:27.378879 5acc         Options.compression_opts.use_zstd_dict_trainer: true
+2025/07/17-09:19:27.378888 5acc         Options.compression_opts.parallel_threads: 1
+2025/07/17-09:19:27.378898 5acc                  Options.compression_opts.enabled: false
+2025/07/17-09:19:27.378907 5acc         Options.compression_opts.max_dict_buffer_bytes: 0
+2025/07/17-09:19:27.378917 5acc      Options.level0_file_num_compaction_trigger: 4
+2025/07/17-09:19:27.378928 5acc          Options.level0_slowdown_writes_trigger: 20
+2025/07/17-09:19:27.378942 5acc              Options.level0_stop_writes_trigger: 36
+2025/07/17-09:19:27.378960 5acc                   Options.target_file_size_base: 67108864
+2025/07/17-09:19:27.378980 5acc             Options.target_file_size_multiplier: 1
+2025/07/17-09:19:27.378995 5acc                Options.max_bytes_for_level_base: 268435456
+2025/07/17-09:19:27.379007 5acc Options.level_compaction_dynamic_level_bytes: 1
+2025/07/17-09:19:27.379018 5acc          Options.max_bytes_for_level_multiplier: 10.000000
+2025/07/17-09:19:27.379029 5acc Options.max_bytes_for_level_multiplier_addtl[0]: 1
+2025/07/17-09:19:27.379039 5acc Options.max_bytes_for_level_multiplier_addtl[1]: 1
+2025/07/17-09:19:27.379049 5acc Options.max_bytes_for_level_multiplier_addtl[2]: 1
+2025/07/17-09:19:27.379059 5acc Options.max_bytes_for_level_multiplier_addtl[3]: 1
+2025/07/17-09:19:27.379077 5acc Options.max_bytes_for_level_multiplier_addtl[4]: 1
+2025/07/17-09:19:27.379089 5acc Options.max_bytes_for_level_multiplier_addtl[5]: 1
+2025/07/17-09:19:27.379100 5acc Options.max_bytes_for_level_multiplier_addtl[6]: 1
+2025/07/17-09:19:27.379109 5acc       Options.max_sequential_skip_in_iterations: 8
+2025/07/17-09:19:27.379119 5acc                    Options.max_compaction_bytes: 1677721600
+2025/07/17-09:19:27.379129 5acc                        Options.arena_block_size: 1048576
+2025/07/17-09:19:27.379139 5acc   Options.soft_pending_compaction_bytes_limit: 68719476736
+2025/07/17-09:19:27.379152 5acc   Options.hard_pending_compaction_bytes_limit: 274877906944
+2025/07/17-09:19:27.379162 5acc                Options.disable_auto_compactions: 0
+2025/07/17-09:19:27.379174 5acc                        Options.compaction_style: kCompactionStyleLevel
+2025/07/17-09:19:27.379193 5acc                          Options.compaction_pri: kMinOverlappingRatio
+2025/07/17-09:19:27.379209 5acc Options.compaction_options_universal.size_ratio: 1
+2025/07/17-09:19:27.379224 5acc Options.compaction_options_universal.min_merge_width: 2
+2025/07/17-09:19:27.379236 5acc Options.compaction_options_universal.max_merge_width: 4294967295
+2025/07/17-09:19:27.379247 5acc Options.compaction_options_universal.max_size_amplification_percent: 200
+2025/07/17-09:19:27.379258 5acc Options.compaction_options_universal.compression_size_percent: -1
+2025/07/17-09:19:27.379270 5acc Options.compaction_options_universal.stop_style: kCompactionStopStyleTotalSize
+2025/07/17-09:19:27.379280 5acc Options.compaction_options_universal.max_read_amp: -1
+2025/07/17-09:19:27.379291 5acc Options.compaction_options_fifo.max_table_files_size: 1073741824
+2025/07/17-09:19:27.379302 5acc Options.compaction_options_fifo.allow_compaction: 0
+2025/07/17-09:19:27.379316 5acc                   Options.table_properties_collectors: 
+2025/07/17-09:19:27.379327 5acc                   Options.inplace_update_support: 0
+2025/07/17-09:19:27.379348 5acc                 Options.inplace_update_num_locks: 10000
+2025/07/17-09:19:27.379362 5acc               Options.memtable_prefix_bloom_size_ratio: 0.000000
+2025/07/17-09:19:27.379410 5acc               Options.memtable_whole_key_filtering: 0
+2025/07/17-09:19:27.379424 5acc   Options.memtable_huge_page_size: 0
+2025/07/17-09:19:27.379433 5acc                           Options.bloom_locality: 0
+2025/07/17-09:19:27.379442 5acc                    Options.max_successive_merges: 0
+2025/07/17-09:19:27.379451 5acc             Options.strict_max_successive_merges: 0
+2025/07/17-09:19:27.379460 5acc                Options.optimize_filters_for_hits: 0
+2025/07/17-09:19:27.379467 5acc                Options.paranoid_file_checks: 0
+2025/07/17-09:19:27.379483 5acc                Options.force_consistency_checks: 1
+2025/07/17-09:19:27.379494 5acc                Options.report_bg_io_stats: 0
+2025/07/17-09:19:27.379511 5acc                               Options.ttl: 2592000
+2025/07/17-09:19:27.379523 5acc          Options.periodic_compaction_seconds: 0
+2025/07/17-09:19:27.379534 5acc                        Options.default_temperature: kUnknown
+2025/07/17-09:19:27.379546 5acc  Options.preclude_last_level_data_seconds: 0
+2025/07/17-09:19:27.379556 5acc    Options.preserve_internal_time_seconds: 0
+2025/07/17-09:19:27.379566 5acc                       Options.enable_blob_files: false
+2025/07/17-09:19:27.379576 5acc                           Options.min_blob_size: 0
+2025/07/17-09:19:27.379585 5acc                          Options.blob_file_size: 268435456
+2025/07/17-09:19:27.379598 5acc                   Options.blob_compression_type: NoCompression
+2025/07/17-09:19:27.379609 5acc          Options.enable_blob_garbage_collection: false
+2025/07/17-09:19:27.379620 5acc      Options.blob_garbage_collection_age_cutoff: 0.250000
+2025/07/17-09:19:27.379633 5acc Options.blob_garbage_collection_force_threshold: 1.000000
+2025/07/17-09:19:27.379644 5acc          Options.blob_compaction_readahead_size: 0
+2025/07/17-09:19:27.379654 5acc                Options.blob_file_starting_level: 0
+2025/07/17-09:19:27.379664 5acc         Options.experimental_mempurge_threshold: 0.000000
+2025/07/17-09:19:27.379677 5acc            Options.memtable_max_range_deletions: 0
+2025/07/17-09:19:27.447182 5acc DB pointer 000001734D61D5C0
