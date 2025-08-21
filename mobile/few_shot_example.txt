@@ -1,0 +1,100 @@
+# Question 1
+Q: Where did Android Device Type C fail in high-priority test cases?
+A:
+result = df[
+    (df["Device Type"].str.contains("Android Device Type C", case=False, na=False)) &
+    (df["Status"].str.strip().str.lower() == "fail") &
+    (df["Priority"].str.strip().str.lower() == "high")
+].apply(
+    lambda x: f"{x['Device Type']} failed in category: {x['Category']}, subcategory: {x['Subcategory']}. Expected: {x['Expected Result']}",
+    axis=1
+).tolist()
+
+# Question 2
+Q: Show me all Smart TV devices that failed in UI/UX
+A:
+result = df[
+    (df["Device Type"].str.contains("Smart TV", case=False, na=False)) &
+    (df["Category"].str.contains("UI/UX", case=False, na=False)) &
+    (df["Status"].str.strip().str.lower() == "fail")
+]
+Q: In which categories Android Device Type D testing is pending?
+A:
+result = df[
+    (df["Device Type"].str.contains("Android Device Type D", case=False, na=False)) &
+    (df["Status"].str.strip().str.lower() == "pending")
+]["Category"].dropna().unique().tolist()
+
+if not result:
+    result = ["No matching records found."]
+# Question 3
+Q: What were the failures for Tablet Device Type-1 tested by tester Priyanka?
+A:
+result = df[
+    (df["Device Type"].str.contains("Tablet Device Type-1", case=False, na=False)) &
+    (df["Tester"].str.contains("priyanka", case=False, na=False)) &
+    (df["Status"].str.strip().str.lower() == "fail")
+].apply(
+    lambda x: f"{x['Device Type']} tested by {x['Tester']} failed in {x['Category']} → {x['Subcategory']}",
+    axis=1
+).tolist()
+
+# Question 4
+Q: List all failed test cases for Android Device Type B in subcategory 'navigation'
+A:
+result = df[
+    (df["Device Type"].str.contains("Android Device Type B", case=False, na=False)) &
+    (df["Subcategory"].str.contains("navigation", case=False, na=False)) &
+    (df["Status"].str.strip().str.lower() == "fail")
+].apply(
+    lambda x: f"{x['Device Type']} failed in navigation ({x['Category']} > {x['Subcategory']}). Expected: {x['Expected Result']}",
+    axis=1
+).tolist()
+
+# Question 5
+Q: Give me notes for Android Device Type-D
+A:
+result = df[df["Device Type"].str.contains("Android Device Type-D", case=False, na=False)][["Device Type", "Notes"]]
+
+# Question 6
+Q: What is the status of Tablet Device Type-1 in UI/UX category?
+A:
+result = df[
+    (df["Device Type"].str.contains("Tablet Device Type-1", case=False, na=False)) &
+    (df["Category"].str.contains("UI/UX", case=False, na=False))
+][["Device Type", "Category", "Status"]]
+
+# Question 7
+Q: List devices with high-priority failures in Security category.
+A:
+result = df[
+    (df["Priority"].str.strip().str.lower() == "high") &
+    (df["Status"].str.strip().str.lower() == "fail") &
+    (df["Category"].str.contains("Security", case=False, na=False))
+][["Device Type", "Category", "Subcategory"]]
+
+# Question 8
+Q: Show all devices tested by Priya
+A:
+result = df[df["Tester"].str.contains("Priya", case=False, na=False)][["Device Type", "Tester", "Status"]]
+
+# Question 9
+Q: Show devices where test result passed and priority was low.
+A:
+result = df[
+    (df["Status"].str.strip().str.lower() == "pass") &
+    (df["Priority"].str.strip().str.lower() == "low")
+][["Device Type", "Status", "Priority"]]
+
+# Question 10
+Q: What are the expected results for failed tests in Network category?
+A:
+result = df[
+    (df["Category"].str.contains("Network", case=False, na=False)) &
+    (df["Status"].str.strip().str.lower() == "fail")
+][["Device Type", "Expected Result"]]
+
+# Question 11
+Q: List all categories and subcategories tested for Wearable Device Type-Beta.
+A:
+result = df[df["Device Type"].str.contains("Wearable Device Type-Beta", case=False, na=False)][["Device Type", "Category", "Subcategory"]]

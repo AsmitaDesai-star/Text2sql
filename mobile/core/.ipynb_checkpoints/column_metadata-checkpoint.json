@@ -1,0 +1,16 @@
+{
+  "Test ID": "Unique identifier for the test case.",
+  "Category": "High-level area of testing (e.g., UI/UX, Connectivity, Hardware).",
+  "Subcategory": "Specific feature tested within the category (e.g., Layout, WiFi, Ports).",
+  "Device Type": "Type of device tested, including platform and type code (e.g., Android Device Type-A, Smart TV Device Type-Gamma).",
+  "Test Case Description": "Narrative describing what is being tested.",
+  "Expected Result": "Expected outcome if the feature works correctly.",
+  "Actual Result": "What happened during the test.",
+  "Status": "Outcome of the test case: Pass, Fail, Blocked, or Pending.",
+  "Priority": "Priority level of the test case (Low, Medium, High).",
+  "Execution Time (min)": "Time in minutes taken to execute the test.",
+  "Tester": "Name of the tester who executed the test.",
+  "Date": "Date on which the test was executed.",
+  "Build Version": "Software build being tested.",
+  "Notes": "Additional observations or findings from the test."
+}

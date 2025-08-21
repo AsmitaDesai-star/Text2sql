@@ -1,0 +1,244 @@
+2025/07/29-09:32:57.610549 4a70 RocksDB version: 9.9.3
+2025/07/29-09:32:57.616947 4a70 Compile date 2024-12-05 01:25:31
+2025/07/29-09:32:57.617031 4a70 DB SUMMARY
+2025/07/29-09:32:57.617082 4a70 Host name (Env):  WLHQ-1486
+2025/07/29-09:32:57.617124 4a70 DB Session ID:  C794RVO5Q2REVJ56MOA7
+2025/07/29-09:32:57.618967 4a70 SST files in ./storage\collections\mobile_column_descriptions\0\segments\2f6c9ba1-853b-442a-9ca1-260d8c2e0dc9\payload_index dir, Total Num: 0, files: 
+2025/07/29-09:32:57.619050 4a70 Write Ahead Log file in ./storage\collections\mobile_column_descriptions\0\segments\2f6c9ba1-853b-442a-9ca1-260d8c2e0dc9\payload_index: 
+2025/07/29-09:32:57.619749 4a70                         Options.error_if_exists: 0
+2025/07/29-09:32:57.619797 4a70                       Options.create_if_missing: 1
+2025/07/29-09:32:57.630422 4a70                         Options.paranoid_checks: 1
+2025/07/29-09:32:57.631178 4a70             Options.flush_verify_memtable_count: 1
+2025/07/29-09:32:57.631207 4a70          Options.compaction_verify_record_count: 1
+2025/07/29-09:32:57.631230 4a70                               Options.track_and_verify_wals_in_manifest: 0
+2025/07/29-09:32:57.631251 4a70        Options.verify_sst_unique_id_in_manifest: 1
+2025/07/29-09:32:57.631271 4a70                                     Options.env: 00000226B7169A60
+2025/07/29-09:32:57.631314 4a70                                      Options.fs: WinFS
+2025/07/29-09:32:57.632401 4a70                                Options.info_log: 00000226E0260FE0
+2025/07/29-09:32:57.632438 4a70                Options.max_file_opening_threads: 16
+2025/07/29-09:32:57.632459 4a70                              Options.statistics: 0000000000000000
+2025/07/29-09:32:57.632482 4a70                               Options.use_fsync: 0
+2025/07/29-09:32:57.632502 4a70                       Options.max_log_file_size: 1048576
+2025/07/29-09:32:57.632523 4a70                  Options.max_manifest_file_size: 1073741824
+2025/07/29-09:32:57.634075 4a70                   Options.log_file_time_to_roll: 0
+2025/07/29-09:32:57.634116 4a70                       Options.keep_log_file_num: 1
+2025/07/29-09:32:57.634139 4a70                    Options.recycle_log_file_num: 0
+2025/07/29-09:32:57.634161 4a70                         Options.allow_fallocate: 1
+2025/07/29-09:32:57.634184 4a70                        Options.allow_mmap_reads: 0
+2025/07/29-09:32:57.634204 4a70                       Options.allow_mmap_writes: 0
+2025/07/29-09:32:57.634223 4a70                        Options.use_direct_reads: 0
+2025/07/29-09:32:57.635031 4a70                        Options.use_direct_io_for_flush_and_compaction: 0
+2025/07/29-09:32:57.635084 4a70          Options.create_missing_column_families: 1
+2025/07/29-09:32:57.635109 4a70                              Options.db_log_dir: 
+2025/07/29-09:32:57.635127 4a70                                 Options.wal_dir: 
+2025/07/29-09:32:57.635158 4a70                Options.table_cache_numshardbits: 6
+2025/07/29-09:32:57.635183 4a70                         Options.WAL_ttl_seconds: 0
+2025/07/29-09:32:57.635824 4a70                       Options.WAL_size_limit_MB: 0
+2025/07/29-09:32:57.635860 4a70                        Options.max_write_batch_group_size_bytes: 1048576
+2025/07/29-09:32:57.635881 4a70             Options.manifest_preallocation_size: 4194304
+2025/07/29-09:32:57.635902 4a70                     Options.is_fd_close_on_exec: 1
+2025/07/29-09:32:57.635922 4a70                   Options.advise_random_on_open: 1
+2025/07/29-09:32:57.635941 4a70                    Options.db_write_buffer_size: 0
+2025/07/29-09:32:57.636638 4a70                    Options.write_buffer_manager: 00000226B8E59750
+2025/07/29-09:32:57.636668 4a70           Options.random_access_max_buffer_size: 1048576
+2025/07/29-09:32:57.636692 4a70                      Options.use_adaptive_mutex: 0
+2025/07/29-09:32:57.636713 4a70                            Options.rate_limiter: 0000000000000000
+2025/07/29-09:32:57.636735 4a70     Options.sst_file_manager.rate_bytes_per_sec: 0
+2025/07/29-09:32:57.636760 4a70                       Options.wal_recovery_mode: 0
+2025/07/29-09:32:57.637590 4a70                  Options.enable_thread_tracking: 0
+2025/07/29-09:32:57.637628 4a70                  Options.enable_pipelined_write: 0
+2025/07/29-09:32:57.637649 4a70                  Options.unordered_write: 0
+2025/07/29-09:32:57.637669 4a70         Options.allow_concurrent_memtable_write: 1
+2025/07/29-09:32:57.637690 4a70      Options.enable_write_thread_adaptive_yield: 1
+2025/07/29-09:32:57.637708 4a70             Options.write_thread_max_yield_usec: 100
+2025/07/29-09:32:57.637726 4a70            Options.write_thread_slow_yield_usec: 3
+2025/07/29-09:32:57.637742 4a70                               Options.row_cache: None
+2025/07/29-09:32:57.637760 4a70                              Options.wal_filter: None
+2025/07/29-09:32:57.637778 4a70             Options.avoid_flush_during_recovery: 0
+2025/07/29-09:32:57.637794 4a70             Options.allow_ingest_behind: 0
+2025/07/29-09:32:57.637810 4a70             Options.two_write_queues: 0
+2025/07/29-09:32:57.637827 4a70             Options.manual_wal_flush: 0
+2025/07/29-09:32:57.637844 4a70             Options.wal_compression: 0
+2025/07/29-09:32:57.637861 4a70             Options.background_close_inactive_wals: 0
+2025/07/29-09:32:57.637878 4a70             Options.atomic_flush: 0
+2025/07/29-09:32:57.637895 4a70             Options.avoid_unnecessary_blocking_io: 0
+2025/07/29-09:32:57.637912 4a70             Options.prefix_seek_opt_in_only: 0
+2025/07/29-09:32:57.637929 4a70                 Options.persist_stats_to_disk: 0
+2025/07/29-09:32:57.637947 4a70                 Options.write_dbid_to_manifest: 1
+2025/07/29-09:32:57.637987 4a70                 Options.write_identity_file: 1
+2025/07/29-09:32:57.638006 4a70                 Options.log_readahead_size: 0
+2025/07/29-09:32:57.638025 4a70                 Options.file_checksum_gen_factory: Unknown
+2025/07/29-09:32:57.638044 4a70                 Options.best_efforts_recovery: 0
+2025/07/29-09:32:57.638062 4a70                Options.max_bgerror_resume_count: 2147483647
+2025/07/29-09:32:57.638079 4a70            Options.bgerror_resume_retry_interval: 1000000
+2025/07/29-09:32:57.638098 4a70             Options.allow_data_in_errors: 0
+2025/07/29-09:32:57.638116 4a70             Options.db_host_id: __hostname__
+2025/07/29-09:32:57.638134 4a70             Options.enforce_single_del_contracts: true
+2025/07/29-09:32:57.638152 4a70             Options.metadata_write_temperature: kUnknown
+2025/07/29-09:32:57.638170 4a70             Options.wal_write_temperature: kUnknown
+2025/07/29-09:32:57.638188 4a70             Options.max_background_jobs: 2
+2025/07/29-09:32:57.638207 4a70             Options.max_background_compactions: -1
+2025/07/29-09:32:57.638227 4a70             Options.max_subcompactions: 1
+2025/07/29-09:32:57.638245 4a70             Options.avoid_flush_during_shutdown: 0
+2025/07/29-09:32:57.638265 4a70           Options.writable_file_max_buffer_size: 1048576
+2025/07/29-09:32:57.638283 4a70             Options.delayed_write_rate : 16777216
+2025/07/29-09:32:57.638302 4a70             Options.max_total_wal_size: 0
+2025/07/29-09:32:57.638321 4a70             Options.delete_obsolete_files_period_micros: 180000000
+2025/07/29-09:32:57.638339 4a70                   Options.stats_dump_period_sec: 600
+2025/07/29-09:32:57.638370 4a70                 Options.stats_persist_period_sec: 600
+2025/07/29-09:32:57.638389 4a70                 Options.stats_history_buffer_size: 1048576
+2025/07/29-09:32:57.638406 4a70                          Options.max_open_files: 256
+2025/07/29-09:32:57.638424 4a70                          Options.bytes_per_sync: 0
+2025/07/29-09:32:57.638441 4a70                      Options.wal_bytes_per_sync: 0
+2025/07/29-09:32:57.638460 4a70                   Options.strict_bytes_per_sync: 0
+2025/07/29-09:32:57.638477 4a70       Options.compaction_readahead_size: 2097152
+2025/07/29-09:32:57.638494 4a70                  Options.max_background_flushes: -1
+2025/07/29-09:32:57.638512 4a70 Options.daily_offpeak_time_utc: 
+2025/07/29-09:32:57.638529 4a70 Compression algorithms supported:
+2025/07/29-09:32:57.638624 4a70 	kZSTD supported: 0
+2025/07/29-09:32:57.638651 4a70 	kSnappyCompression supported: 1
+2025/07/29-09:32:57.638671 4a70 	kBZip2Compression supported: 0
+2025/07/29-09:32:57.638690 4a70 	kZlibCompression supported: 0
+2025/07/29-09:32:57.638708 4a70 	kLZ4Compression supported: 1
+2025/07/29-09:32:57.638725 4a70 	kXpressCompression supported: 0
+2025/07/29-09:32:57.638742 4a70 	kLZ4HCCompression supported: 1
+2025/07/29-09:32:57.638763 4a70 	kZSTDNotFinalCompression supported: 0
+2025/07/29-09:32:57.638782 4a70 Fast CRC32 supported: Not supported on x86
+2025/07/29-09:32:57.638800 4a70 DMutex implementation: std::mutex
+2025/07/29-09:32:57.638817 4a70 Jemalloc supported: 0
+2025/07/29-09:32:57.749188 4a70               Options.comparator: leveldb.BytewiseComparator
+2025/07/29-09:32:57.749251 4a70           Options.merge_operator: None
+2025/07/29-09:32:57.749274 4a70        Options.compaction_filter: None
+2025/07/29-09:32:57.749294 4a70        Options.compaction_filter_factory: None
+2025/07/29-09:32:57.749372 4a70  Options.sst_partitioner_factory: None
+2025/07/29-09:32:57.749399 4a70         Options.memtable_factory: SkipListFactory
+2025/07/29-09:32:57.749464 4a70            Options.table_factory: BlockBasedTable
+2025/07/29-09:32:57.749581 4a70            table_factory options:   flush_block_policy_factory: FlushBlockBySizePolicyFactory (000002268F776810)
+  cache_index_and_filter_blocks: 0
+  cache_index_and_filter_blocks_with_high_priority: 1
+  pin_l0_filter_and_index_blocks_in_cache: 0
+  pin_top_level_index_and_filter: 1
+  index_type: 0
+  data_block_index_type: 0
+  index_shortening: 1
+  data_block_hash_table_util_ratio: 0.750000
+  checksum: 4
+  no_block_cache: 0
+  block_cache: 00000226E2907FC0
+  block_cache_name: LRUCache
+  block_cache_options:
+    capacity : 33554432
+    num_shard_bits : 6
+    strict_capacity_limit : 0
+    memory_allocator : None
+    high_pri_pool_ratio: 0.500
+    low_pri_pool_ratio: 0.000
+  persistent_cache: 0000000000000000
+  block_size: 4096
+  block_size_deviation: 10
+  block_restart_interval: 16
+  index_block_restart_interval: 1
+  metadata_block_size: 4096
+  partition_filters: 0
+  use_delta_encoding: 1
+  filter_policy: nullptr
+  whole_key_filtering: 1
+  verify_compression: 0
+  read_amp_bytes_per_bit: 0
+  format_version: 6
+  enable_index_compression: 1
+  block_align: 0
+  max_auto_readahead_size: 262144
+  prepopulate_block_cache: 0
+  initial_auto_readahead_size: 8192
+  num_file_reads_for_auto_readahead: 2
+2025/07/29-09:32:57.749619 4a70        Options.write_buffer_size: 10485760
+2025/07/29-09:32:57.749640 4a70  Options.max_write_buffer_number: 2
+2025/07/29-09:32:57.749659 4a70          Options.compression: LZ4
+2025/07/29-09:32:57.749678 4a70                  Options.bottommost_compression: Disabled
+2025/07/29-09:32:57.749698 4a70       Options.prefix_extractor: nullptr
+2025/07/29-09:32:57.749717 4a70   Options.memtable_insert_with_hint_prefix_extractor: nullptr
+2025/07/29-09:32:57.749737 4a70             Options.num_levels: 7
+2025/07/29-09:32:57.749755 4a70        Options.min_write_buffer_number_to_merge: 1
+2025/07/29-09:32:57.749774 4a70     Options.max_write_buffer_number_to_maintain: 0
+2025/07/29-09:32:57.749793 4a70     Options.max_write_buffer_size_to_maintain: 0
+2025/07/29-09:32:57.749814 4a70            Options.bottommost_compression_opts.window_bits: -14
+2025/07/29-09:32:57.749833 4a70                  Options.bottommost_compression_opts.level: 32767
+2025/07/29-09:32:57.749852 4a70               Options.bottommost_compression_opts.strategy: 0
+2025/07/29-09:32:57.749880 4a70         Options.bottommost_compression_opts.max_dict_bytes: 0
+2025/07/29-09:32:57.749917 4a70         Options.bottommost_compression_opts.zstd_max_train_bytes: 0
+2025/07/29-09:32:57.749940 4a70         Options.bottommost_compression_opts.parallel_threads: 1
+2025/07/29-09:32:57.749960 4a70                  Options.bottommost_compression_opts.enabled: false
+2025/07/29-09:32:57.749981 4a70         Options.bottommost_compression_opts.max_dict_buffer_bytes: 0
+2025/07/29-09:32:57.750002 4a70         Options.bottommost_compression_opts.use_zstd_dict_trainer: true
+2025/07/29-09:32:57.750035 4a70            Options.compression_opts.window_bits: -14
+2025/07/29-09:32:57.750062 4a70                  Options.compression_opts.level: 32767
+2025/07/29-09:32:57.750086 4a70               Options.compression_opts.strategy: 0
+2025/07/29-09:32:57.750119 4a70         Options.compression_opts.max_dict_bytes: 0
+2025/07/29-09:32:57.750141 4a70         Options.compression_opts.zstd_max_train_bytes: 0
+2025/07/29-09:32:57.750161 4a70         Options.compression_opts.use_zstd_dict_trainer: true
+2025/07/29-09:32:57.750180 4a70         Options.compression_opts.parallel_threads: 1
+2025/07/29-09:32:57.750198 4a70                  Options.compression_opts.enabled: false
+2025/07/29-09:32:57.750215 4a70         Options.compression_opts.max_dict_buffer_bytes: 0
+2025/07/29-09:32:57.750232 4a70      Options.level0_file_num_compaction_trigger: 4
+2025/07/29-09:32:57.750249 4a70          Options.level0_slowdown_writes_trigger: 20
+2025/07/29-09:32:57.750267 4a70              Options.level0_stop_writes_trigger: 36
+2025/07/29-09:32:57.750286 4a70                   Options.target_file_size_base: 67108864
+2025/07/29-09:32:57.750302 4a70             Options.target_file_size_multiplier: 1
+2025/07/29-09:32:57.750320 4a70                Options.max_bytes_for_level_base: 268435456
+2025/07/29-09:32:57.750337 4a70 Options.level_compaction_dynamic_level_bytes: 1
+2025/07/29-09:32:57.750372 4a70          Options.max_bytes_for_level_multiplier: 10.000000
+2025/07/29-09:32:57.750415 4a70 Options.max_bytes_for_level_multiplier_addtl[0]: 1
+2025/07/29-09:32:57.750435 4a70 Options.max_bytes_for_level_multiplier_addtl[1]: 1
+2025/07/29-09:32:57.750454 4a70 Options.max_bytes_for_level_multiplier_addtl[2]: 1
+2025/07/29-09:32:57.750471 4a70 Options.max_bytes_for_level_multiplier_addtl[3]: 1
+2025/07/29-09:32:57.750491 4a70 Options.max_bytes_for_level_multiplier_addtl[4]: 1
+2025/07/29-09:32:57.750510 4a70 Options.max_bytes_for_level_multiplier_addtl[5]: 1
+2025/07/29-09:32:57.750528 4a70 Options.max_bytes_for_level_multiplier_addtl[6]: 1
+2025/07/29-09:32:57.750546 4a70       Options.max_sequential_skip_in_iterations: 8
+2025/07/29-09:32:57.750564 4a70                    Options.max_compaction_bytes: 1677721600
+2025/07/29-09:32:57.750583 4a70                        Options.arena_block_size: 1048576
+2025/07/29-09:32:57.750602 4a70   Options.soft_pending_compaction_bytes_limit: 68719476736
+2025/07/29-09:32:57.750621 4a70   Options.hard_pending_compaction_bytes_limit: 274877906944
+2025/07/29-09:32:57.750642 4a70                Options.disable_auto_compactions: 0
+2025/07/29-09:32:57.750664 4a70                        Options.compaction_style: kCompactionStyleLevel
+2025/07/29-09:32:57.750684 4a70                          Options.compaction_pri: kMinOverlappingRatio
+2025/07/29-09:32:57.750703 4a70 Options.compaction_options_universal.size_ratio: 1
+2025/07/29-09:32:57.750720 4a70 Options.compaction_options_universal.min_merge_width: 2
+2025/07/29-09:32:57.750737 4a70 Options.compaction_options_universal.max_merge_width: 4294967295
+2025/07/29-09:32:57.750756 4a70 Options.compaction_options_universal.max_size_amplification_percent: 200
+2025/07/29-09:32:57.750776 4a70 Options.compaction_options_universal.compression_size_percent: -1
+2025/07/29-09:32:57.750797 4a70 Options.compaction_options_universal.stop_style: kCompactionStopStyleTotalSize
+2025/07/29-09:32:57.750816 4a70 Options.compaction_options_universal.max_read_amp: -1
+2025/07/29-09:32:57.750836 4a70 Options.compaction_options_fifo.max_table_files_size: 1073741824
+2025/07/29-09:32:57.750854 4a70 Options.compaction_options_fifo.allow_compaction: 0
+2025/07/29-09:32:57.750875 4a70                   Options.table_properties_collectors: 
+2025/07/29-09:32:57.750892 4a70                   Options.inplace_update_support: 0
+2025/07/29-09:32:57.750911 4a70                 Options.inplace_update_num_locks: 10000
+2025/07/29-09:32:57.750930 4a70               Options.memtable_prefix_bloom_size_ratio: 0.000000
+2025/07/29-09:32:57.750949 4a70               Options.memtable_whole_key_filtering: 0
+2025/07/29-09:32:57.751046 4a70   Options.memtable_huge_page_size: 0
+2025/07/29-09:32:57.751073 4a70                           Options.bloom_locality: 0
+2025/07/29-09:32:57.751098 4a70                    Options.max_successive_merges: 0
+2025/07/29-09:32:57.751118 4a70             Options.strict_max_successive_merges: 0
+2025/07/29-09:32:57.751136 4a70                Options.optimize_filters_for_hits: 0
+2025/07/29-09:32:57.751155 4a70                Options.paranoid_file_checks: 0
+2025/07/29-09:32:57.751178 4a70                Options.force_consistency_checks: 1
+2025/07/29-09:32:57.751197 4a70                Options.report_bg_io_stats: 0
+2025/07/29-09:32:57.751216 4a70                               Options.ttl: 2592000
+2025/07/29-09:32:57.751234 4a70          Options.periodic_compaction_seconds: 0
+2025/07/29-09:32:57.751253 4a70                        Options.default_temperature: kUnknown
+2025/07/29-09:32:57.751270 4a70  Options.preclude_last_level_data_seconds: 0
+2025/07/29-09:32:57.751296 4a70    Options.preserve_internal_time_seconds: 0
+2025/07/29-09:32:57.751321 4a70                       Options.enable_blob_files: false
+2025/07/29-09:32:57.751340 4a70                           Options.min_blob_size: 0
+2025/07/29-09:32:57.751375 4a70                          Options.blob_file_size: 268435456
+2025/07/29-09:32:57.751397 4a70                   Options.blob_compression_type: NoCompression
+2025/07/29-09:32:57.751417 4a70          Options.enable_blob_garbage_collection: false
+2025/07/29-09:32:57.751440 4a70      Options.blob_garbage_collection_age_cutoff: 0.250000
+2025/07/29-09:32:57.751471 4a70 Options.blob_garbage_collection_force_threshold: 1.000000
+2025/07/29-09:32:57.751505 4a70          Options.blob_compaction_readahead_size: 0
+2025/07/29-09:32:57.751531 4a70                Options.blob_file_starting_level: 0
+2025/07/29-09:32:57.751554 4a70         Options.experimental_mempurge_threshold: 0.000000
+2025/07/29-09:32:57.751574 4a70            Options.memtable_max_range_deletions: 0
+2025/07/29-09:32:57.865531 4a70 DB pointer 00000226E0290A00
