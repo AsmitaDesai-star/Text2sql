@@ -101,6 +101,39 @@ class TestAPI:
         assert response.status_code == 200
         data = response.json()
         assert "success" in data
+    
+    def test_ask_endpoint_success_rate_category(self):
+        """Test ask endpoint with category success rate query."""
+        response = client.post("/ask", json={"question": "Which category has highest success rate in terms of test cases?"})
+        assert response.status_code == 200
+        data = response.json()
+        
+        assert data["success"] == True
+        assert "success_rate" in data["generated_code"].lower() or "pass_tests" in data["generated_code"].lower()
+        assert "groupby" in data["generated_code"].lower()
+        assert "category" in data["generated_code"].lower()
+    
+    def test_ask_endpoint_pass_rate_category(self):
+        """Test ask endpoint with pass rate for each category query."""
+        response = client.post("/ask", json={"question": "What is the pass rate for each category?"})
+        assert response.status_code == 200
+        data = response.json()
+        
+        assert data["success"] == True
+        assert "pass_rate" in data["generated_code"].lower() or "pass_tests" in data["generated_code"].lower()
+        assert "groupby" in data["generated_code"].lower()
+        assert "category" in data["generated_code"].lower()
+    
+    def test_ask_endpoint_device_pass_percentage(self):
+        """Test ask endpoint with device type pass percentage query."""
+        response = client.post("/ask", json={"question": "Which device type has the highest pass percentage?"})
+        assert response.status_code == 200
+        data = response.json()
+        
+        assert data["success"] == True
+        assert "pass_percentage" in data["generated_code"].lower() or "pass_tests" in data["generated_code"].lower()
+        assert "groupby" in data["generated_code"].lower()
+        assert "device type" in data["generated_code"].lower()
 
 if __name__ == "__main__":
     pytest.main([__file__])
